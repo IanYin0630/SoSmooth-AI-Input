@@ -1,9 +1,8 @@
 // 網站設定：平常只需要改這個檔案。
 window.SITE = {
   // 安裝檔的下載網址。空白＝按鈕會顯示「準備中」。
-  // 建議放 GitHub Releases，例如：
-  // "https://github.com/IanYin0630/SoSmooth-AI-Input/releases/latest/download/SoSmoothAIInput-Setup.exe"
-  downloadUrl: "",
+  // latest 會自動指到最新的 Release，附檔名稱固定用 SoSmooth-AI-Input-Setup.exe 就不用改這裡。
+  downloadUrl: "https://github.com/IanYin0630/SoSmooth-AI-Input/releases/latest/download/SoSmooth-AI-Input-Setup.exe",
 
   // 安裝檔的 SHA-256（讓使用者核對檔案）。空白＝使用說明裡不顯示這一段。每次換安裝檔都要改。
   sha256: "ea3bc3946c00eadad057c8ed60b1cbb01beae2abc90ea2bf35b9c8e1767371a2",
