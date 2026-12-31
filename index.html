@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手順AI輸入法｜會看整句選字的注音輸入法</title>
+<meta name="description" content="手順AI輸入法是 Windows 注音輸入法。AI 看整句話決定用哪個字，全部在你的電腦上執行，不連網。">
+<meta name="theme-color" content="#124837">
+<!-- 分享到 LINE、Facebook 時的預覽圖。網址改了，這兩行也要改 -->
+<meta property="og:url" content="https://ianyin0630.github.io/SoSmooth-AI-Input/">
+<meta property="og:image" content="https://ianyin0630.github.io/SoSmooth-AI-Input/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="手順AI輸入法">
+<meta property="og:description" content="手起鍵落，順暢忘我。會看整句選字的 Windows 注音輸入法，不連網。">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/goround-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="top wrap">
+  <a class="brand" href="#main">手順<img src="assets/ai-mark.png" alt="AI" width="32" height="32">輸入法</a>
+  <nav aria-label="主選單">
+    <a href="#features">功能</a>
+    <a href="guide.html">使用說明</a>
+    <a href="#faq">常見問題</a>
+    <a class="nav-dl" href="#download">下載</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <h1><mark>手</mark>起鍵落，<br class="narrow"><mark>順</mark>暢忘我</h1>
+    <p class="lead">Windows 注音輸入法。AI 看完整句話，再決定用哪個字。</p>
+    <div class="actions">
+      <a class="btn" data-download="hero" href="#download">下載 Windows 版</a>
+      <a class="btn-quiet" href="#video">看影片</a>
+    </div>
+
+    <div class="fix" id="fix">
+      <span class="was" aria-hidden="true">他</span>
+      <p class="line big" data-line="她/ㄊㄚ 是/ㄕˋ 我/ㄨㄛˇ 妹/ㄇㄟˋ 妹/ㄇㄟ˙">她是我妹妹</p>
+      <svg class="ring" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M22 16C44-3 88 4 95 40c6 36-24 58-52 55C12 92-2 64 6 37 12 17 34 5 62 6"/></svg>
+    </div>
+    <p class="note">打到「妹妹」，前面的「他」自動改成「她」。</p>
+  </section>
+
+  <section class="video-band" id="video" aria-labelledby="video-h">
+    <div class="wrap">
+      <h2 id="video-h">兩分鐘看完它怎麼選字</h2>
+      <!-- 換影片：用同樣的檔名 promo.mp4 蓋掉就好；封面是 promo-poster.jpg -->
+      <video controls playsinline preload="none" width="1920" height="1080" poster="assets/promo-poster.jpg" id="promo">
+        <source src="assets/promo.mp4" type="video/mp4">
+        你的瀏覽器不能播放影片，<a href="assets/promo.mp4">可以改成直接打開影片檔</a>。
+      </video>
+    </div>
+  </section>
+
+  <section class="features wrap" id="features" aria-label="功能">
+    <article>
+      <div>
+        <h2>同一個音，看整句決定</h2>
+        <p>「程式」和「城市」注音一模一樣。前後文不同，選出來的字就不同。</p>
+      </div>
+      <p class="line" data-line="程/ㄔㄥˊ! 式/ㄕˋ! 設/ㄕㄜˋ 計/ㄐㄧˋ 師/ㄕ 住/ㄓㄨˋ 在/ㄗㄞˋ 城/ㄔㄥˊ! 市/ㄕˋ! 裡/ㄌㄧˇ">程式設計師住在城市裡</p>
+    </article>
+    <article>
+      <div>
+        <h2>ㄥ 打成 ㄣ，照樣選對</h2>
+        <p>ㄓㄗ、ㄔㄘ、ㄕㄙ、ㄣㄥ 這些相近的音打錯了，AI 會從整句話猜回來。不需要的話可以關掉。</p>
+      </div>
+      <p class="line" data-line="星/ㄒㄧㄣ~ 期/ㄑㄧˊ 三/ㄙㄢ 一/ㄧˋ 起/ㄑㄧˇ 吃/ㄔ 飯/ㄈㄢˋ">星期三一起吃飯</p>
+    </article>
+    <article>
+      <div>
+        <h2>中英文混著打</h2>
+        <p>打到英文不用切換輸入法。判斷錯了按 ↑ 換過來，下次就記得。</p>
+      </div>
+      <p class="line" data-line="明/ㄇㄧㄥˊ 天/ㄊㄧㄢ meeting 的/ㄉㄜ˙ PDF 寄/ㄐㄧˋ 給/ㄍㄟˇ 我/ㄨㄛˇ">明天 meeting 的 PDF 寄給我</p>
+    </article>
+    <article>
+      <div>
+        <h2>選過一次，下次記得</h2>
+        <p>朋友的名字沒選對，按 ↓ 選一次。之後再打同樣的音，會優先用你選過的字。</p>
+      </div>
+      <p class="line" data-line="明/ㄇㄧㄥˊ 天/ㄊㄧㄢ 約/ㄩㄝ 美/ㄇㄟˇ! 鈴/ㄌㄧㄥˊ! 吃/ㄔ 飯/ㄈㄢˋ">明天約美鈴吃飯</p>
+    </article>
+  </section>
+
+  <section class="offline">
+    <div class="wrap">
+      <p class="line crossed" data-line="網/ㄨㄤˇ" aria-hidden="true"></p>
+      <div>
+        <h2>不連網</h2>
+        <p>選字的 AI 裝在你的電腦裡，打的字不會送到任何地方。沒有網路也能用，不需要顯示卡。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="keys wrap" id="keys" aria-labelledby="keys-h">
+    <h2 id="keys-h">記住這幾個鍵就夠了</h2>
+    <dl>
+      <div><dt><kbd>Shift</kbd></dt><dd>按一下，在中英混打和純英文之間切換</dd></div>
+      <div><dt><kbd>↓</kbd></dt><dd>打開選字清單，用數字鍵選</dd></div>
+      <div><dt><kbd>↑</kbd></dt><dd>把前一個詞在中文和英文、數字之間切換</dd></div>
+      <div><dt><kbd>Ctrl</kbd> <kbd>,</kbd></dt><dd>打全形逗號，組字不會中斷。句號、頓號也一樣</dd></div>
+      <div><dt><kbd>`</kbd></dt><dd>叫出符號表：→、℃、「」都在裡面</dd></div>
+      <div><dt><kbd>滑鼠右鍵</kbd></dt><dd>在工作列右下角的輸入法圖示上按，可以改輸入模式、相似音等設定</dd></div>
+    </dl>
+    <p class="more"><a href="guide.html">看完整的使用說明</a></p>
+  </section>
+
+  <section class="download" id="download" aria-labelledby="dl-h">
+    <div class="wrap">
+      <h2 id="dl-h">下載手順AI輸入法</h2>
+      <p>Windows 10 或 11，64 位元。安裝後約占 1&nbsp;GB。</p>
+      <button class="btn" type="button" data-download="main">下載 Windows 版</button>
+      <p class="soon" id="soon" role="status"></p>
+      <p><a href="guide.html#warning">Windows 跳出警告畫面怎麼辦？</a></p>
+    </div>
+  </section>
+
+  <section class="faq wrap" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">常見問題</h2>
+    <details>
+      <summary>安裝後要怎麼切換過去？</summary>
+      <p>按 <kbd class="win"><svg viewBox="0 0 16 16" role="img" aria-label="Windows 鍵"><path d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg></kbd> <kbd>空白鍵</kbd>，選「手順AI輸入法」。清單裡沒有的話，登出再登入一次。</p>
+    </details>
+    <details>
+      <summary>會不會讓電腦變慢？</summary>
+      <p>AI 只在你打字的時候計算，一句大約幾十毫秒。沒在打字時幾乎不使用處理器。</p>
+    </details>
+    <details>
+      <summary>我選過的字存在哪裡？</summary>
+      <p>存在你自己的電腦上。在工作列的輸入法圖示按右鍵，選「開啟設定資料夾」就看得到，用記事本就能修改。</p>
+    </details>
+    <details>
+      <summary>要付費嗎？</summary>
+      <p>目前的版本免費，個人和公司都可以用。以後推出的新版本或新功能可能會收費，你已經安裝的免費版本仍然可以繼續用。</p>
+    </details>
+    <details>
+      <summary>Mac 或手機可以用嗎？</summary>
+      <p>目前只有 Windows 版。</p>
+    </details>
+  </section>
+
+  <section class="support wrap" id="support" aria-labelledby="sp-h" data-donate hidden>
+    <h2 id="sp-h">支持開發</h2>
+    <p>覺得好用，可以自由贊助。贊助不是購買，有沒有贊助，能用的功能都一樣，也不包含以後的付費功能。</p>
+    <p class="more"><a>前往贊助</a></p>
+  </section>
+
+  <section class="thanks wrap" id="thanks" aria-labelledby="th-h">
+    <h2 id="th-h">特別感謝</h2>
+    <ul>
+      <li>中山附醫人工智慧中心的玉綺，提供圖示想法</li>
+      <li>中興大學電機研究所的老王，提供圖示想法</li>
+      <li>美術顧問 鄞先生</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <nav class="foot-nav" aria-label="頁尾選單">
+    <a href="guide.html">使用說明</a>
+    <a href="legal.html#terms">使用條款</a>
+    <a href="legal.html#privacy">隱私權政策</a>
+    <span data-feedback hidden><a>意見回饋</a></span>
+  </nav>
+  <p>聯絡信箱：<a href="mailto:sosmooth.ai.input@gmail.com">sosmooth.ai.input@gmail.com</a></p>
+  <p>© 2026 老鄞　手順AI輸入法 SoSmooth AI Input</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
