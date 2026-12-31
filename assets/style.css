@@ -149,3 +149,5 @@ code{font-family:Consolas,monospace;background:#e7f1eb;padding:.1em .35em;border
 .shot img{border-radius:8px}
 .shots figcaption{margin-top:.5rem;font-weight:700}
 @media (max-width:560px){.shots{grid-template-columns:1fr}}
+
+[tabindex="-1"]:focus{outline:none}

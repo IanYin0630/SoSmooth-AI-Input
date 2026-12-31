@@ -2,6 +2,33 @@
   "use strict";
   var cfg = window.SITE || {};
 
+  // ---- 頁內連結：只捲動，不在網址後面加 #；重新整理時回到最上方 ----
+  function cleanUrl() {
+    if (location.hash) history.replaceState(history.state, "", location.pathname + location.search);
+  }
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest("a[href]");
+    if (!a || !a.hash || a.target || a.origin !== location.origin || a.pathname !== location.pathname) return;
+    var to = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    if (!to) return;
+    e.preventDefault();
+    if (to.id === "main" && !a.classList.contains("skip")) { window.scrollTo(0, 0); return; }  // 左上角的標誌
+    to.scrollIntoView();
+    if (!to.hasAttribute("tabindex")) to.setAttribute("tabindex", "-1");   // 用鍵盤操作的人，接下來從這一區繼續
+    to.focus({ preventScroll: true });
+  });
+  var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+  if (nav && nav.type === "reload") {
+    history.scrollRestoration = "manual";
+    cleanUrl();
+    window.scrollTo({ top: 0, behavior: "instant" });
+    addEventListener("load", function () { setTimeout(function () { history.scrollRestoration = "auto"; }, 0); });
+  } else {
+    // 從別頁連過來的（例如 index.html#download）：瀏覽器先捲到那一區，再把 # 拿掉
+    addEventListener("load", function () { setTimeout(cleanUrl, 0); });
+  }
+
   // ---- 作業簿格子：data-line="字/注音 …"；「!」＝螢光筆，「~」＝打錯的音，沒有「/」＝英文 ----
   function el(tag, cls, text) {
     var e = document.createElement(tag);
