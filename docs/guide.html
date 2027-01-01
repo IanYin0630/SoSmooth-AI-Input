@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用說明｜手順AI輸入法</title>
+<meta name="description" content="手順AI輸入法的安裝步驟、Windows 警告畫面的處理方式、三種輸入模式、選字、右鍵選單和標點符號。">
+<meta name="theme-color" content="#124837">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="guide">
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="top wrap">
+  <a class="brand" href="index.html">手順<img src="assets/ai-mark.png" alt="AI" width="32" height="32">輸入法</a>
+  <nav aria-label="主選單">
+    <a href="index.html#features">功能</a>
+    <a href="guide.html" aria-current="page">使用說明</a>
+    <a href="index.html#faq">常見問題</a>
+    <a class="nav-dl" href="index.html#download">下載</a>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+  <h1>使用說明</h1>
+  <nav class="toc" aria-label="本頁目錄">
+    <a href="#install">安裝</a>
+    <a href="#warning">出現警告畫面</a>
+    <a href="#modes">輸入模式</a>
+    <a href="#pick">選字</a>
+    <a href="#menu">右鍵選單</a>
+    <a href="#punct">標點符號</a>
+    <a href="#data">更新與移除</a>
+    <a href="#trouble">遇到問題</a>
+  </nav>
+
+  <section id="install">
+    <h2>安裝</h2>
+    <ol>
+      <li>打開下載好的安裝程式。Windows 問「是否允許變更」時，按「是」。</li>
+      <li>照畫面按「下一步」、「我接受」，等它跑完。</li>
+      <li>按 <kbd class="win"><svg viewBox="0 0 16 16" role="img" aria-label="Windows 鍵"><path d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg></kbd> <kbd>空白鍵</kbd>，選「手順AI輸入法」就能開始打字。</li>
+    </ol>
+    <p>清單裡沒有的話，登出再登入一次。</p>
+  </section>
+
+  <section id="warning">
+    <h2>Windows 跳出警告畫面</h2>
+    <p>這個程式還沒有購買數位簽章，所以 Windows 認不出作者，會先擋下來問你。<strong>請先確認檔案是從這個網站下載的</strong>，再照下面的步驟做。從別的地方拿到的檔案，請不要執行。</p>
+    <h3>「Windows 已保護您的電腦」</h3>
+    <div class="shots">
+      <figure><img src="assets/guide-smartscreen-1.png" width="532" height="498" loading="lazy" alt="藍色的「Windows 已保護您的電腦」畫面，說明文字下方有「其他資訊」連結"><figcaption>1. 按「其他資訊」</figcaption></figure>
+      <figure><img src="assets/guide-smartscreen-2.png" width="532" height="498" loading="lazy" alt="按過「其他資訊」的畫面，下方多了「仍要執行」按鈕"><figcaption>2. 按「仍要執行」</figcaption></figure>
+    </div>
+    <h3>「目前無法連線至 SmartScreen」</h3>
+    <p>表示電腦現在沒有網路，Windows 沒辦法查這個檔案。可以連上網路後再試一次，或直接按「執行」。</p>
+    <h3>瀏覽器說檔案「不常下載」</h3>
+    <p>在下載清單裡這個檔案的旁邊按「⋯」，選「保留」。</p>
+    <h3>「智慧型應用程式控制」封鎖了這個程式</h3>
+    <p>部分 Windows 11 電腦有這項保護，它沒有「仍要執行」可以按。不建議為了安裝而關掉它，請等有數位簽章的版本。</p>
+    <div id="hash" hidden>
+      <h3>想確認檔案沒有被改過</h3>
+      <p>在 PowerShell 輸入 <code>Get-FileHash</code>，後面空一格，把安裝程式拖進視窗，按 Enter。算出來的結果要和這一串一樣：</p>
+      <p><code class="sha" id="sha"></code></p>
+    </div>
+  </section>
+
+  <section id="modes">
+    <h2>三種輸入模式</h2>
+    <p>工作列右下角的圖示會顯示現在是哪一種。按一下 <kbd>Shift</kbd> 切換。</p>
+
+    <article class="mode main-mode">
+      <img src="assets/mode-mix.png" alt="中英混打的圖示" width="72" height="72">
+      <div>
+        <h3>中英混打</h3>
+        <p>平常用這個就好。中文、英文、數字直接接著打，不用切換。</p>
+        <p class="line" data-line="明/ㄇㄧㄥˊ 天/ㄊㄧㄢ meeting 的/ㄉㄜ˙ PDF 寄/ㄐㄧˋ 給/ㄍㄟˇ 我/ㄨㄛˇ">明天 meeting 的 PDF 寄給我</p>
+        <h4>判斷錯了，按 <kbd>↑</kbd></h4>
+        <p>同樣的按鍵有時中文、英文都說得通，這時會先當成中文。游標停在那個詞的後面，按 <kbd>↑</kbd> 就會換過來。英文換過一次，下次就記得。</p>
+        <h4>一定要打英文，按住 <kbd>Shift</kbd></h4>
+        <p>按住 <kbd>Shift</kbd> 打字母，出來的一定是英文。放開之後，接著打的鍵會優先當成注音。</p>
+        <h4>一聲的字要按 <kbd>空白鍵</kbd></h4>
+        <p>按了聲調或空白，才算打完一個字。還沒按就打標點，會變成英文，例如「ai。」。忘了按的話，按 <kbd>←</kbd> 再按 <kbd>↑</kbd> 就會改回中文。</p>
+        <h4>數字直接打</h4>
+        <p>在中英混打模式，用上排數字鍵就能打「10分鐘」、「2024年」、「10:30」。少數數字剛好也是一個字，例如 94 是「愛」，要數字時一樣按 <kbd>↑</kbd>。右邊的數字鍵盤永遠只打數字。</p>
+      </div>
+    </article>
+
+    <article class="mode">
+      <img src="assets/mode-chi.png" alt="純注音的圖示" width="72" height="72">
+      <div>
+        <h3>純注音</h3>
+        <p>字母鍵一律當成注音。只打中文的人可以用這個。一開始沒有打開，要先到<a href="#menu">右鍵選單</a>的「輸入模式」勾選。</p>
+      </div>
+    </article>
+
+    <article class="mode">
+      <img src="assets/mode-eng.png" alt="英文的圖示" width="72" height="72">
+      <div>
+        <h3>英文</h3>
+        <p>和一般英文鍵盤一樣。</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="pick">
+    <h2>選字</h2>
+    <p>用標準注音鍵盤打字，AI 會隨著整句的意思改字。打完按 <kbd>Enter</kbd> 送出。</p>
+    <p>有字選錯時：</p>
+    <ol>
+      <li>用 <kbd>←</kbd> <kbd>→</kbd> 把游標移到那個字。</li>
+      <li>按 <kbd>↓</kbd> 打開選字清單。</li>
+      <li>按數字鍵選。選過的字，下次會優先出現。</li>
+    </ol>
+  </section>
+
+  <section id="menu">
+    <h2>右鍵選單</h2>
+    <p>在工作列右下角的輸入法圖示上按<strong>滑鼠右鍵</strong>，常用的設定都在這裡。</p>
+    <figure class="shot"><img src="assets/guide-menu.png" width="394" height="274" loading="lazy" alt="在工作列的輸入法圖示上按右鍵打開的選單：輸入模式、AI 選字、相似音、半形、開啟設定資料夾"></figure>
+    <dl class="menu-list">
+      <div><dt>輸入模式</dt><dd>勾選要用哪幾種。按 <kbd>Shift</kbd> 時，只會在勾選的模式之間切換。</dd></div>
+      <div><dt>AI 選字</dt><dd>可以改成自動、手動（按 <kbd>Tab</kbd> 才修正），或關閉。</dd></div>
+      <div><dt>相似音</dt><dd>打錯相近的音也找得到字。可以整個關掉，或只留 ㄓㄗ、ㄣㄥ 這類你常混淆的。</dd></div>
+      <div><dt>全形／半形</dt><dd>決定 <kbd>Shift</kbd> 加符號鍵打出「！？」還是「!?」。選單上顯示的是目前的狀態。</dd></div>
+      <div><dt>開啟設定資料夾</dt><dd>設定檔和選字紀錄都在裡面，可以用記事本修改。</dd></div>
+    </dl>
+  </section>
+
+  <section id="punct">
+    <h2>標點符號</h2>
+    <p>按住 <kbd>Ctrl</kbd> 打標點，組字不會中斷。</p>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">按鍵</th><th scope="col">打出來</th></tr></thead>
+      <tbody>
+        <tr><td><kbd>Ctrl</kbd> 加 <kbd>,</kbd> <kbd>.</kbd> <kbd>'</kbd> <kbd>;</kbd></td><td>， 。 、 ；</td></tr>
+        <tr><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> 加 <kbd>;</kbd> <kbd>/</kbd> <kbd>1</kbd></td><td>： ？ ！</td></tr>
+        <tr><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> 加 <kbd>9</kbd> <kbd>0</kbd></td><td>（ ）</td></tr>
+        <tr><td><kbd>Ctrl</kbd> 加 <kbd>[</kbd> <kbd>]</kbd></td><td>「 」</td></tr>
+        <tr><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> 加 <kbd>[</kbd> <kbd>]</kbd></td><td>『 』</td></tr>
+        <tr><td><kbd>Ctrl</kbd> <kbd>Shift</kbd> 加 <kbd>-</kbd> <kbd>.</kbd></td><td>—— ……</td></tr>
+      </tbody>
+    </table></div>
+    <p>其他符號按 <kbd>`</kbd> 打開符號表。用數字鍵選，<kbd>Tab</kbd> 換類別，<kbd>Esc</kbd> 關閉。</p>
+  </section>
+
+  <section id="data">
+    <h2>更新與移除</h2>
+    <p><strong>更新：</strong>下載新版直接執行，不用先移除舊版。設定和選字紀錄都會保留。</p>
+    <p><strong>移除：</strong>到 Windows 的「設定 → 應用程式」找到「手順AI輸入法」，按「解除安裝」。最後會問你要不要一起刪掉選字紀錄。</p>
+  </section>
+
+  <section id="trouble">
+    <h2>遇到問題</h2>
+    <details><summary>選字突然變笨了</summary><p>AI 可能沒有啟動。重新開機通常就會恢復。</p></details>
+    <details><summary>輸入法清單裡找不到</summary><p>先登出再登入一次。還是沒有的話，到「設定 → 時間與語言 → 語言與地區 → 中文（台灣）→ 語言選項 → 新增鍵盤」，選「手順AI輸入法」。</p></details>
+    <details><summary>安裝時說電腦上已經有 PIME</summary><p>PIME 是另一套輸入法平台，和本程式不能同時存在。安裝程式會先問你要不要移除它。</p></details>
+    <p class="more" data-feedback hidden>還是沒解決？<a>填表單告訴我們</a></p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <nav class="foot-nav" aria-label="頁尾選單">
+    <a href="guide.html">使用說明</a>
+    <a href="legal.html#terms">使用條款</a>
+    <a href="legal.html#privacy">隱私權政策</a>
+    <span data-feedback hidden><a>意見回饋</a></span>
+  </nav>
+  <p>聯絡信箱：<a href="mailto:sosmooth.ai.input@gmail.com">sosmooth.ai.input@gmail.com</a></p>
+  <p>© 2026 老鄞　手順AI輸入法 SoSmooth AI Input</p>
+</footer>
+<script src="config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

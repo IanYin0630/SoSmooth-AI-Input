@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ianyin0630.github.io/SoSmooth-AI-Input/"><img src="assets/readme/banner.png" width="860" alt="手起鍵落，順暢忘我。Windows 注音輸入法，AI 看完整句話，再決定用哪個字。"></a>
+  <a href="https://ianyin0630.github.io/SoSmooth-AI-Input/"><img src="docs/assets/readme/banner.png" width="860" alt="手起鍵落，順暢忘我。Windows 注音輸入法，AI 看完整句話，再決定用哪個字。"></a>
 </p>
 
 <h1 align="center">手順AI輸入法</h1>
@@ -22,9 +22,9 @@
 
 ## 介紹影片
 
-[![兩分鐘看完它怎麼選字](assets/promo-poster.jpg)](https://ianyin0630.github.io/SoSmooth-AI-Input/#video)
+[![兩分鐘看完它怎麼選字](docs/assets/promo-poster.jpg)](https://www.youtube.com/watch?v=OU3pGyhzmVQ)
 
-點圖片到官方網站播放，約兩分鐘。
+點圖片到 YouTube 播放，約兩分鐘。
 
 ## 功能
 
@@ -32,25 +32,25 @@
 
 「程式」和「城市」注音一模一樣。前後文不同，選出來的字就不同。
 
-<img src="assets/readme/same-sound.png" width="700" alt="程式設計師住在城市裡">
+<img src="docs/assets/readme/same-sound.png" width="700" alt="程式設計師住在城市裡">
 
 ### 相近的音打錯了，照樣選對
 
 ㄓㄗ、ㄔㄘ、ㄕㄙ、ㄣㄥ 這些容易混淆的音打錯了，AI 會從整句話猜回來。可以整個關掉，或只留你常混淆的幾組。
 
-<img src="assets/readme/similar-sound.png" width="498" alt="星期三一起吃飯，「星」的注音打成ㄒㄧㄣ">
+<img src="docs/assets/readme/similar-sound.png" width="498" alt="星期三一起吃飯，「星」的注音打成ㄒㄧㄣ">
 
 ### 中文、英文、數字混著打
 
 打到英文不用切換輸入法，「10分鐘」、「2024年」、「10:30」也可以直接打。判斷錯了按 <kbd>↑</kbd> 換過來；英文換過一次，下次就記得。
 
-<img src="assets/readme/mixed.png" width="587" alt="明天 meeting 的 PDF 寄給我">
+<img src="docs/assets/readme/mixed.png" width="587" alt="明天 meeting 的 PDF 寄給我">
 
 ### 選過一次，下次記得
 
 朋友的名字沒選對，按 <kbd>↓</kbd> 選一次。之後再打同樣的音，會優先用你選過的字。
 
-<img src="assets/readme/learn.png" width="498" alt="明天約美鈴吃飯">
+<img src="docs/assets/readme/learn.png" width="498" alt="明天約美鈴吃飯">
 
 ### 不連網
 
@@ -78,7 +78,7 @@
 
 | 1. 按「其他資訊」 | 2. 按「仍要執行」 |
 |---|---|
-| <img src="assets/guide-smartscreen-1.png" width="360" alt="藍色警告畫面，按「其他資訊」"> | <img src="assets/guide-smartscreen-2.png" width="360" alt="按「仍要執行」"> |
+| <img src="docs/assets/guide-smartscreen-1.png" width="360" alt="藍色警告畫面，按「其他資訊」"> | <img src="docs/assets/guide-smartscreen-2.png" width="360" alt="按「仍要執行」"> |
 
 如果是「智慧型應用程式控制」擋下來，它沒有「仍要執行」可以按。不建議為了安裝而關掉它，請等有數位簽章的版本。其他情況請看[完整說明](https://ianyin0630.github.io/SoSmooth-AI-Input/guide.html#warning)。
 
